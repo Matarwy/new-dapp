@@ -2,12 +2,12 @@
   "name": "dapp-starter",
   "version": "0.3.0",
   "scripts": {
-    "build": "npx hardhat compile --network localhost && next build",
-    "dev": "next dev",
+    "build": "node init && npx hardhat compile --network localhost && next build",
+    "dev": "node init && next dev",
     "lint": "next lint",
     "lint:sol": "npx solhint 'contracts/**/*.sol'",
     "prepare": "husky install",
-    "start": "next start",
+    "start": "node init && next start",
     "test": "npx hardhat test"
   },
   "dependencies": {
